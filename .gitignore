@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+notes.txt
+*.tfvars
+*.tfvars.json
+.env
+.DS_Store
+
